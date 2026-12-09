@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796761037903,
+  "lastUpdate": 1796857313064,
   "repoUrl": "https://github.com/moov-io/wire20022",
   "entries": {
     "moov-io/wire20022": [
@@ -26448,6 +26448,340 @@ window.BENCHMARK_DATA = {
             "value": 9775,
             "unit": "allocs/op",
             "extra": "1490 times\n2 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "renovate[bot]",
+            "username": "renovate[bot]",
+            "email": "29139614+renovate[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "5ea53042021d96b8a967fc5e9f53f32dad1a66ea",
+          "message": "chore(deps): update go toolchain directive to v1.27.5 (#84)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-08T17:15:03Z",
+          "url": "https://github.com/moov-io/wire20022/commit/5ea53042021d96b8a967fc5e9f53f32dad1a66ea"
+        },
+        "date": 1796857311418,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkCustomerCreditTransfer",
+            "value": 1519622.5,
+            "unit": "ns/op\t1829282 B/op\t22046 allocs/op",
+            "extra": "802 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCustomerCreditTransfer - ns/op",
+            "value": 1519622.5,
+            "unit": "ns/op",
+            "extra": "802 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCustomerCreditTransfer - B/op",
+            "value": 1829282,
+            "unit": "B/op",
+            "extra": "802 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCustomerCreditTransfer - allocs/op",
+            "value": 22046,
+            "unit": "allocs/op",
+            "extra": "802 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ConnectionCheck",
+            "value": 49459.5,
+            "unit": "ns/op\t71998 B/op\t842 allocs/op",
+            "extra": "24241 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ConnectionCheck - ns/op",
+            "value": 49459.5,
+            "unit": "ns/op",
+            "extra": "24241 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ConnectionCheck - B/op",
+            "value": 71998,
+            "unit": "B/op",
+            "extra": "24241 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ConnectionCheck - allocs/op",
+            "value": 842,
+            "unit": "allocs/op",
+            "extra": "24241 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ConnectionCheck",
+            "value": 55371,
+            "unit": "ns/op\t72142 B/op\t955 allocs/op",
+            "extra": "21643 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ConnectionCheck - ns/op",
+            "value": 55371,
+            "unit": "ns/op",
+            "extra": "21643 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ConnectionCheck - B/op",
+            "value": 72142,
+            "unit": "B/op",
+            "extra": "21643 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ConnectionCheck - allocs/op",
+            "value": 955,
+            "unit": "allocs/op",
+            "extra": "21643 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/DrawdownRequest",
+            "value": 322756,
+            "unit": "ns/op\t476538 B/op\t5699 allocs/op",
+            "extra": "3792 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/DrawdownRequest - ns/op",
+            "value": 322756,
+            "unit": "ns/op",
+            "extra": "3792 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/DrawdownRequest - B/op",
+            "value": 476538,
+            "unit": "B/op",
+            "extra": "3792 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/DrawdownRequest - allocs/op",
+            "value": 5699,
+            "unit": "allocs/op",
+            "extra": "3792 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/DrawdownRequest",
+            "value": 969521,
+            "unit": "ns/op\t1423574 B/op\t17563 allocs/op",
+            "extra": "1236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/DrawdownRequest - ns/op",
+            "value": 969521,
+            "unit": "ns/op",
+            "extra": "1236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/DrawdownRequest - B/op",
+            "value": 1423574,
+            "unit": "B/op",
+            "extra": "1236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/DrawdownRequest - allocs/op",
+            "value": 17563,
+            "unit": "allocs/op",
+            "extra": "1236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/Master",
+            "value": 1544.5,
+            "unit": "ns/op\t1024 B/op\t18 allocs/op",
+            "extra": "753319 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/Master - ns/op",
+            "value": 1544.5,
+            "unit": "ns/op",
+            "extra": "753319 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/Master - B/op",
+            "value": 1024,
+            "unit": "B/op",
+            "extra": "753319 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/Master - allocs/op",
+            "value": 18,
+            "unit": "allocs/op",
+            "extra": "753319 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/Master",
+            "value": 262762.5,
+            "unit": "ns/op\t363058 B/op\t4625 allocs/op",
+            "extra": "4509 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/Master - ns/op",
+            "value": 262762.5,
+            "unit": "ns/op",
+            "extra": "4509 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/Master - B/op",
+            "value": 363058,
+            "unit": "B/op",
+            "extra": "4509 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/Master - allocs/op",
+            "value": 4625,
+            "unit": "allocs/op",
+            "extra": "4509 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentReturn",
+            "value": 2609,
+            "unit": "ns/op\t3744 B/op\t41 allocs/op",
+            "extra": "448236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentReturn - ns/op",
+            "value": 2609,
+            "unit": "ns/op",
+            "extra": "448236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentReturn - B/op",
+            "value": 3744,
+            "unit": "B/op",
+            "extra": "448236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentReturn - allocs/op",
+            "value": 41,
+            "unit": "allocs/op",
+            "extra": "448236 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentReturn",
+            "value": 486354.5,
+            "unit": "ns/op\t690556 B/op\t8635 allocs/op",
+            "extra": "2473 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentReturn - ns/op",
+            "value": 486354.5,
+            "unit": "ns/op",
+            "extra": "2473 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentReturn - B/op",
+            "value": 690556,
+            "unit": "B/op",
+            "extra": "2473 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentReturn - allocs/op",
+            "value": 8635,
+            "unit": "allocs/op",
+            "extra": "2473 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentStatusRequest",
+            "value": 106098,
+            "unit": "ns/op\t151180 B/op\t1868 allocs/op",
+            "extra": "10000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentStatusRequest - ns/op",
+            "value": 106098,
+            "unit": "ns/op",
+            "extra": "10000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentStatusRequest - B/op",
+            "value": 151180,
+            "unit": "B/op",
+            "extra": "10000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/PaymentStatusRequest - allocs/op",
+            "value": 1868,
+            "unit": "allocs/op",
+            "extra": "10000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentStatusRequest",
+            "value": 268453.5,
+            "unit": "ns/op\t367399 B/op\t4712 allocs/op",
+            "extra": "4482 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentStatusRequest - ns/op",
+            "value": 268453.5,
+            "unit": "ns/op",
+            "extra": "4482 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentStatusRequest - B/op",
+            "value": 367399,
+            "unit": "B/op",
+            "extra": "4482 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/PaymentStatusRequest - allocs/op",
+            "value": 4712,
+            "unit": "allocs/op",
+            "extra": "4482 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ReturnRequestResponse",
+            "value": 287505.5,
+            "unit": "ns/op\t414390 B/op\t4981 allocs/op",
+            "extra": "4176 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ReturnRequestResponse - ns/op",
+            "value": 287505.5,
+            "unit": "ns/op",
+            "extra": "4176 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ReturnRequestResponse - B/op",
+            "value": 414390,
+            "unit": "B/op",
+            "extra": "4176 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkWriteXML/ReturnRequestResponse - allocs/op",
+            "value": 4981,
+            "unit": "allocs/op",
+            "extra": "4176 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ReturnRequestResponse",
+            "value": 541319,
+            "unit": "ns/op\t779846 B/op\t9775 allocs/op",
+            "extra": "2209 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ReturnRequestResponse - ns/op",
+            "value": 541319,
+            "unit": "ns/op",
+            "extra": "2209 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ReturnRequestResponse - B/op",
+            "value": 779846,
+            "unit": "B/op",
+            "extra": "2209 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkParseXML/ReturnRequestResponse - allocs/op",
+            "value": 9775,
+            "unit": "allocs/op",
+            "extra": "2209 times\n2 procs"
           }
         ]
       }
